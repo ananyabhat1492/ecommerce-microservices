@@ -1,2 +1,2 @@
 # ecommerce-microservices
-E-Commerce Microservices Platform
+E-Commerce Microservices Platform Payment Service
